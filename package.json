@@ -1,1 +1,1 @@
-{"private":true,"scripts":{"start":"node backend/server.mjs","inbox":"node backend/server.mjs --inbox"}}
+{"private":true,"scripts":{"start":"node backend/server.mjs","inbox":"node backend/server.mjs --inbox"},"dependencies":{"@neondatabase/serverless":"^1.2.2"}}
