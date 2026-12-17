@@ -1,0 +1,32 @@
+[
+ {"title":"Talk Circuit",
+ "category":"Full stack",
+ "stack":"React · Socket.IO · MongoDB",
+ "summary":"A real-time chat room with online presence and message history.",
+ "detail":"Express handles sign-up and login with bcrypt and JWT. The React client merges incoming messages with saved history by ID to avoid duplicates."},
+
+ {"title":"Task Manager",
+ "category":"Full stack",
+ "stack":"React · Express · MongoDB",
+ "summary":"A shared workspace for assigning tasks and tracking deadlines.",
+ "detail":"Admins assign work and export Excel reports. Team members check off subtasks, and the API recalculates progress and status."},
+ {
+    "title": "EduElevate",
+    "category": "Full stack",
+    "stack": "React.js · Node.js · JavaScript · Express.js · MongoDB · Stripe",
+    "summary": "An online learning platform where students can explore, purchase and access courses through secure online payments.",
+    "detail": "Students can register, browse courses, complete payments through Stripe and access their purchased learning content. Administrators can create and manage courses, upload educational content and set course prices. Role-based access separates student and administrator functionality."
+  },
+
+ {"title":"Expense Tracker",
+ "category":"Frontend",
+ "stack":"HTML · CSS · JavaScript",
+ "summary":"A personal ledger that updates your balance as you add transactions.",
+ "detail":"The interface separates income and expenses and animates new entries so the latest transaction is easy to spot."},
+
+ {"title":"Digital Clock",
+ "category":"Frontend",
+ "stack":"HTML · CSS · JavaScript",
+ "summary":"A live clock with a circular seconds indicator and local time zone.",
+ "detail":"Switch between 12-hour and 24-hour time. The greeting changes throughout the day and the date updates at midnight."}
+]
